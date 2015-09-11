@@ -2,11 +2,11 @@ Group agreement rules.
 
 Group members!
 
-Benn Burroughs
-Lindelwe Ncube
-Scott Lightfoot
-Aidan Toomey
-David Brumby
+Benn Burroughs  
+Lindelwe Ncube  
+Scott Lightfoot  
+Aidan Toomey  
+David Brumby  
 
 What preferred methods of communication has your team decided on?  
 A facebook group chat to communicate with each other  
