@@ -12,7 +12,7 @@ What preferred methods of communication has your team decided on?
 A facebook group chat to communicate with each other  
   
 
-What are your meeting arrangements?
+What are your meeting arrangements?  
 We will meet after the weekly Prac has ended to discuss the group assignment  
   
 
