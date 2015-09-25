@@ -10,23 +10,23 @@ modern design - rounded corners, black professional colour scheme to appeal to t
 
 Reference Designs : http://www.timeout.com/london/music/classical-music , http://www.mso.com.au/
 
-Content 
--Home 
-call to action 
-registration 
-About us / Info 
-Donations 
-Contact us 
--Events 
-upcoming / past events 
--Gallery 
-Gallery of pictures from past events 
--Sponsers 
-people who sponser the BRO 
--people 
-special guest and life time members of the bro 
--History
-past history of the BRO listed in years 
--Become a player 
-Questionare fill out form to become a player 
+Content  
+-Home   
+call to action   
+registration   
+About us / Info   
+Donations   
+Contact us   
+-Events    
+upcoming / past events    
+-Gallery   
+Gallery of pictures from past events    
+-Sponsers   
+people who sponser the BRO    
+-people    
+special guest and life time members of the bro    
+-History   
+past history of the BRO listed in years    
+-Become a player    
+Questionare fill out form to become a player     
 
